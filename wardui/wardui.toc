@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: WardUI
+## Notes: Enemy critical defensive buff tracker – nameplate icons for PvP
+## Author: SeriousMarc
+## Version: 0.1
+## SavedVariables: WardUIDB
+
+data.lua
+core.lua
+options.lua
